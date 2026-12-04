@@ -1,0 +1,76 @@
+{
+  "projects": [
+    {
+      "id": "proj_retail_kpi",
+      "title": "Retail Sales & Customer Cohort Analytics Dashboard",
+      "difficulty": "Beginner–Intermediate",
+      "estimated_hours": 14,
+      "summary": "Ingest multi-table retail transaction CSVs into SQLite/PostgreSQL, clean anomalies with Pandas, compute retention cohorts in SQL, and publish an interactive Power BI / Plotly dashboard with executive KPI takeaways.",
+      "skills_covered": ["sql", "python", "pandas", "data_cleaning", "eda", "data_visualization", "power_bi", "business_acumen"],
+      "deliverables": ["Cleaned SQL warehouse schema", "EDA notebook with cohort analysis", "Interactive dashboard + 1-page KPI summary"]
+    },
+    {
+      "id": "proj_churn_explainable",
+      "title": "Explainable Customer Churn Prediction & Threshold Simulator",
+      "difficulty": "Intermediate",
+      "estimated_hours": 18,
+      "summary": "Build an end-to-end supervised ML pipeline using Scikit-learn Pipelines, compare Logistic Regression vs. Gradient Boosting with cross-validation, explain feature drivers, and deploy an interactive Streamlit/FastAPI risk simulator.",
+      "skills_covered": ["python", "pandas", "numpy", "statistics", "scikit_learn", "machine_learning", "feature_engineering", "eda", "streamlit", "git"],
+      "deliverables": ["Reproducible training & CV notebook", "Model evaluation report (ROC-AUC, PR curve)", "Interactive what-if web app"]
+    },
+    {
+      "id": "proj_ml_service",
+      "title": "Containerized ML Inference Microservice with CI",
+      "difficulty": "Intermediate",
+      "estimated_hours": 20,
+      "summary": "Wrap a trained PyTorch or Scikit-learn model behind a typed FastAPI service with Pydantic validation, Pytest API tests, Docker packaging, and a GitHub Actions CI pipeline.",
+      "skills_covered": ["python", "machine_learning", "fastapi", "rest_api", "docker", "testing", "cicd", "git", "mlops"],
+      "deliverables": ["FastAPI inference endpoints + OpenAPI docs", "Pytest unit & contract suite", "Dockerfile + GitHub Actions workflow"]
+    },
+    {
+      "id": "proj_semantic_rag",
+      "title": "Campus & Syllabus Semantic Search + RAG Assistant",
+      "difficulty": "Intermediate",
+      "estimated_hours": 18,
+      "summary": "Parse PDF course handouts, chunk and embed paragraphs with Sentence-Transformers, index into FAISS/Chroma, and serve cited answers through FastAPI with an explicit retrieval evaluation script.",
+      "skills_covered": ["python", "nlp", "llm_rag", "nosql", "fastapi", "rest_api", "git", "communication"],
+      "deliverables": ["PDF chunking & FAISS index pipeline", "Grounded Q&A API with source citations", "Retrieval Recall@K evaluation notebook"]
+    },
+    {
+      "id": "proj_etl_warehouse",
+      "title": "Automated Weather & Transit ETL Pipeline",
+      "difficulty": "Intermediate",
+      "estimated_hours": 16,
+      "summary": "Schedule periodic API ingestion in Python, validate schemas, transform star-schema tables with SQL/PySpark, containerize with Docker, and log data quality checks.",
+      "skills_covered": ["python", "sql", "etl_pipelines", "db_design", "pyspark", "docker", "linux", "bash", "testing"],
+      "deliverables": ["Star-schema DDL & transformation scripts", "Automated ingestion & data quality checks", "Containerized runner & README"]
+    },
+    {
+      "id": "proj_fullstack_tracker",
+      "title": "Authenticated Placement & Interview Prep Tracker",
+      "difficulty": "Intermediate",
+      "estimated_hours": 22,
+      "summary": "Build a full-stack React + Tailwind CSS frontend backed by FastAPI/Node.js and SQL, featuring JWT authentication, CRUD progress boards, and automated backend tests.",
+      "skills_covered": ["javascript", "html_css", "react", "tailwind", "rest_api", "sql", "security_auth", "testing", "git", "nodejs", "fastapi"],
+      "deliverables": ["Responsive React + Tailwind dashboard", "JWT-protected REST API with SQL persistence", "Test suite + deployment README"]
+    },
+    {
+      "id": "proj_devops_deploy",
+      "title": "Zero-Downtime Containerized App on Cloud + CI/CD",
+      "difficulty": "Intermediate",
+      "estimated_hours": 16,
+      "summary": "Provision a Linux cloud VM or Cloud Run service, write multi-stage Dockerfiles, automate test-and-deploy via GitHub Actions, and document rollback & health-check procedures.",
+      "skills_covered": ["linux", "bash", "docker", "cicd", "aws", "gcp", "git", "documentation", "security_auth"],
+      "deliverables": ["Multi-stage Dockerfile & compose stack", "CI/CD pipeline config", "Runbook & architecture diagram"]
+    },
+    {
+      "id": "proj_dsa_visualizer",
+      "title": "Algorithmic Pathfinding & Complexity Benchmark Suite",
+      "difficulty": "Beginner–Intermediate",
+      "estimated_hours": 15,
+      "summary": "Implement core graph, tree, and dynamic programming algorithms with clean OOP abstractions, unit tests, and empirical runtime benchmarks.",
+      "skills_covered": ["dsa", "oop", "python", "java", "cpp", "testing", "git", "problem_solving"],
+      "deliverables": ["Modular algorithm library", "Comprehensive edge-case unit tests", "Empirical runtime comparison charts"]
+    }
+  ]
+}
